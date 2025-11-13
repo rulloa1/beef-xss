@@ -1,0 +1,29 @@
+# BeEF-XSS Security Testing Toolkit - Python Dependencies
+# For authorized security testing only
+
+# Core dependencies
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+colorama>=0.4.6
+
+# HTML parsing and sanitization
+lxml>=4.9.3
+html5lib>=1.1
+
+# URL parsing
+urllib3>=2.0.0
+
+# Additional security tools
+validators>=0.22.0
+
+# Optional: For advanced scanning
+selenium>=4.15.0
+
+# Optional: For payload generation
+pyyaml>=6.0.1
+
+# Development dependencies
+pytest>=7.4.0
+pytest-cov>=4.1.0
+black>=23.0.0
+flake8>=6.1.0
